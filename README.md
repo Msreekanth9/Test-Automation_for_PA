@@ -145,9 +145,9 @@ python python/gui.py
 Electronics and Communication Engineering
 GitHub: [Msreekanth9](https://github.com/Msreekanth9)
 
-**[TejaSree]**
+**Martha TejaSree**
 - [Electronics and Communication Engineering]
-- GitHub: [username](https://github.com/username)
+- GitHub: [Martha Tejasree](https://github.com/TejaSree-5)
 
 ## Disclaimer
 
