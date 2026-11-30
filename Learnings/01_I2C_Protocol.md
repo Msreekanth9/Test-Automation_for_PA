@@ -211,18 +211,20 @@ void loop() {
 
 ## 10. How I used I2C in this project
 
-*(Write this section in your own words.)*
+**Devices on the bus**
+- Master: Arduino Mega 2560
+- Peripheral: a memory device on the board under test (part name withheld, as the project is restricted)
+- Address: set by the device's address pins and confirmed with an I2C scanner sketch
 
-- Which devices were on the I2C bus, and their addresses
-- Pull-up resistor values you used or found on the boards
-- Clock speed you chose
-- Problems you faced and how you solved them
-- What you would improve next time
+**Pull-up resistors**
+- 10 kohm on SDA and SCL
 
----
+**Clock speed**
+- Fast mode, 400 kbit/s (set with `Wire.setClock(400000);`)
+
 
 ## 11. References
 
-- NXP I2C-bus specification and user manual (UM10204)
+- Data Sheets 
 - INA260 datasheet (Texas Instruments)
 - Arduino `Wire` library reference
